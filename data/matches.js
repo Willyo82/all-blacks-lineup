@@ -607,6 +607,48 @@ window.ALL_BLACKS_MATCHES = [
       { n: 23, id: "rieko-ioane", name: "Rieko Ioane", caps: 93 }
     ]
   },
+  {
+    id: "2026-11-28-ENG",
+    status: "released",
+    competition: "2026 Nations Championship - Third-Place Playoff",
+    kickoff: "2026-11-28T16:40:00Z",
+    team1: "England",
+    team2: "All Blacks",
+    opponent: "England",
+    venue: "Allianz Stadium, London",
+    sourceUrl: "https://www.allblacks.com/news/all-blacks/all-blacks-name-team-for-nations-championship-third-place-playoff",
+    unavailable: [
+      { id: "will-jordan", name: "Will Jordan", detail: "Hamstring strain" },
+      { id: "codie-taylor", name: "Codie Taylor", detail: "Injury" },
+      { id: "tupou-vaai", name: "Tupou Vaa’i", detail: "Injury" },
+      { id: "anton-lienert-brown", name: "Anton Lienert-Brown", detail: "Injury" }
+    ],
+    lineup: [
+      { n: 1, id: "ethan-de-groot", name: "Ethan de Groot", caps: 48 },
+      { n: 2, id: "asafo-aumua", name: "Asafo Aumua", caps: 30 },
+      { n: 3, id: "fletcher-newell", name: "Fletcher Newell", caps: 46 },
+      { n: 4, id: "scott-barrett", name: "Scott Barrett", caps: 94 },
+      { n: 5, id: "fabian-holland", name: "Fabian Holland", caps: 18 },
+      { n: 6, id: "anton-segner", name: "Anton Segner", caps: 6 },
+      { n: 7, id: "peter-lakai", name: "Peter Lakai", caps: 19 },
+      { n: 8, id: "wallace-sititi", name: "Wallace Sititi", caps: 28 },
+      { n: 9, id: "cortez-ratima", name: "Cortez Ratima", caps: 28 },
+      { n: 10, id: "richie-mo-unga", name: "Richie Mo’unga", caps: 59 },
+      { n: 11, id: "josh-moorby", name: "Josh Moorby", caps: 10 },
+      { n: 12, id: "jordie-barrett", name: "Jordie Barrett", caps: 88, captain: true },
+      { n: 13, id: "leicester-faingaanuku", name: "Leicester Fainga’anuku", caps: 14 },
+      { n: 14, id: "rieko-ioane", name: "Rieko Ioane", caps: 94 },
+      { n: 15, id: "damian-mckenzie", name: "Damian McKenzie", caps: 85 },
+      { n: 16, id: "george-bell", name: "George Bell", caps: 5 },
+      { n: 17, id: "xavier-numia", name: "Xavier Numia", caps: 7 },
+      { n: 18, id: "pasilio-tosi", name: "Pasilio Tosi", caps: 22 },
+      { n: 19, id: "josh-lord", name: "Josh Lord", caps: 19 },
+      { n: 20, id: "ethan-blackadder", name: "Ethan Blackadder", caps: 16 },
+      { n: 21, id: "cameron-roigard", name: "Cam Roigard", caps: 28 },
+      { n: 22, id: "timoci-tavatavanawai", name: "Timoci Tavatavanawai", caps: 4 },
+      { n: 23, id: "beauden-barrett", name: "Beauden Barrett", caps: 150 }
+    ]
+  },
   { id: "2027-04-25-AUS", status: "upcoming", competition: "2027 ANZAC Day Bledisloe Cup", kickoff: "2027-04-25T00:00:00Z", team1: "Australia", team2: "All Blacks", opponent: "Australia", venue: "Suncorp Stadium, Brisbane" },
   { id: "2027-10-02-CHI", status: "upcoming", competition: "2027 Men's Rugby World Cup", kickoff: "2027-10-02T05:15:00Z", team1: "All Blacks", team2: "Chile", opponent: "Chile", venue: "Optus Stadium, Perth" },
   { id: "2027-10-09-AUS", status: "upcoming", competition: "2027 Men's Rugby World Cup", kickoff: "2027-10-09T06:10:00Z", team1: "All Blacks", team2: "Australia", opponent: "Australia", venue: "Accor Stadium, Sydney" },
